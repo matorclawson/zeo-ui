@@ -12,3 +12,5 @@
   axe-core and screenshot tools for the gallery.
 - MIT license and agent instructions.
 - Generated package lockfile from the first registry install on the Linux venue.
+- Self-hosted Space Grotesk and Source Serif 4 (OFL, via @fontsource) in the gallery; no
+  third-party font requests.
