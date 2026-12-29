@@ -11,3 +11,4 @@
   Label, Textarea and Checkbox primitives, a registry build and staleness check, and
   axe-core and screenshot tools for the gallery.
 - MIT license and agent instructions.
+- Generated package lockfile from the first registry install on the Linux venue.
