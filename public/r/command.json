@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "command",
+  "type": "registry:ui",
+  "title": "Command",
+  "dependencies": [
+    "cmdk"
+  ],
+  "registryDependencies": [
+    "zeo-brutalist-theme",
+    "utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/command.tsx",
+      "type": "registry:ui",
+      "content": "import * as React from \"react\";\nimport { Command as CommandPrimitive } from \"cmdk\";\nimport { cn } from \"@/lib/utils\";\n\nexport const Command = React.forwardRef<React.ElementRef<typeof CommandPrimitive>, React.ComponentPropsWithoutRef<typeof CommandPrimitive>>(\n  ({ className, ...props }, ref) => (\n    <CommandPrimitive ref={ref} className={cn(\"flex w-full flex-col border-2 border-border bg-card text-card-foreground shadow-zeo-sm\", className)} {...props} />\n  ),\n);\nCommand.displayName = \"Command\";\n\nexport const CommandInput = React.forwardRef<React.ElementRef<typeof CommandPrimitive.Input>, React.ComponentPropsWithoutRef<typeof CommandPrimitive.Input>>(\n  ({ className, ...props }, ref) => (\n    <CommandPrimitive.Input ref={ref} className={cn(\"h-11 border-b-2 border-border bg-card px-3 text-base placeholder:text-muted-foreground\", className)} {...props} />\n  ),\n);\nCommandInput.displayName = \"CommandInput\";\n\nexport const CommandList = React.forwardRef<React.ElementRef<typeof CommandPrimitive.List>, React.ComponentPropsWithoutRef<typeof CommandPrimitive.List>>(\n  ({ className, ...props }, ref) => <CommandPrimitive.List ref={ref} className={cn(\"max-h-64 overflow-y-auto\", className)} {...props} />,\n);\nCommandList.displayName = \"CommandList\";\n\nexport const CommandEmpty = (props: React.ComponentPropsWithoutRef<typeof CommandPrimitive.Empty>) => (\n  <CommandPrimitive.Empty className=\"p-4 text-sm font-semibold uppercase\" {...props} />\n);\n\nexport const CommandItem = React.forwardRef<React.ElementRef<typeof CommandPrimitive.Item>, React.ComponentPropsWithoutRef<typeof CommandPrimitive.Item>>(\n  ({ className, ...props }, ref) => (\n    <CommandPrimitive.Item ref={ref} className={cn(\"cursor-pointer px-3 py-2 data-[selected=true]:bg-primary data-[selected=true]:text-primary-foreground\", className)} {...props} />\n  ),\n);\nCommandItem.displayName = \"CommandItem\";\n"
+    }
+  ]
+}

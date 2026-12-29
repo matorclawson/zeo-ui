@@ -11,7 +11,6 @@ identical.
 
 Status: Gate 3 scaffold, not released. Proposal documents: zeo-site `docs/design/GATE-1-*`
 and `GATE-2-*`. License: undecided (pending the Architect/Operator ruling); no license
-file is shipped yet.
 
 ## Checks
 

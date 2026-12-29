@@ -1,0 +1,100 @@
+{
+  "name": "zeo-ui",
+  "items": [
+    {
+      "name": "zeo-brutalist-theme",
+      "type": "registry:style",
+      "sha256": "4bf44cc1bc6615d1388c693567d0b6028aac063ff892615d672b56d403375251"
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "sha256": "e71aa6dac88073738b9011b39f4054aae8ed69f03a2f3bb4c9f550460efca738"
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "sha256": "612c2f72d9a144164f836ef134bef9d1505c2f9f550e17d00a71d8ba0fbf5b6c"
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "sha256": "d51a31a9c241a26e5a58c18b6a4a517a898404ed1fb2f5736225f84dcc43d2fe"
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "sha256": "866b5a7cfdd4f097561c50d722d7d96ba24e04a8d90a9d106429108d0ff2b7a1"
+    },
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "sha256": "a11614f246506213ad7c735b986e9bd46f0e19f7686ff03cf085ee1453790c59"
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "sha256": "82f3a94defe80c1fdb07bac8fe9d9350e46b66e8c0fcd0a52b2723b54fb7f39c"
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "sha256": "d0c22b1a5dec65f06a77a7e95aca69d20b2a4ff77dc9d512054ef70d206c4c3d"
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "sha256": "ddf3cb5f93f6838463347ec0b5ce983902b2783ec6b47eb421f1cc63c4a005e9"
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "sha256": "03d246564b2391eac2db43fcbe3db687d5c05f6a891bc176fc1ed07cc543ac52"
+    },
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "sha256": "5d09c19a6cf3b5abf047245c3fd3a6e9c6db374856a418d3c3d344b6e2f2c557"
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "sha256": "cc30bbcb9ce6385cd2cf45642195f70b0e8946b7dc28a5fd46147bd0cb41f215"
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "sha256": "9236a3a7bb40f3546f3a7521382434af5f396d13381ecd0357a78b944aa6acb6"
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "sha256": "ce8af0cedb7749cf72776353c2e6632322304330adbd507dbccf3959194ab7ba"
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "sha256": "dde54151d318e85795ed37c16b6515377aeb96362759738b56394e07e52fcc98"
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "sha256": "3afd3556c90a2a557446891ac14a9b58d4a3a991fad3531e1469eefa0c4338d8"
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "sha256": "196b1525e9f0e9a41b77b4523116df2548cd1a949cd0e5e511b36d678bfbd9c9"
+    },
+    {
+      "name": "sonner",
+      "type": "registry:ui",
+      "sha256": "181e3dffc9aa4fd47dd783bc1143a7fee072506c1e0343e4241b5cacea8efd7f"
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "sha256": "1e18059fcbdafe45ac2c4d16a602512567df7e94a745386194c3dda8063f34de"
+    }
+  ]
+}

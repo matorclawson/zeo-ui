@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "tooltip",
+  "type": "registry:ui",
+  "title": "Tooltip",
+  "dependencies": [
+    "@radix-ui/react-tooltip"
+  ],
+  "registryDependencies": [
+    "zeo-brutalist-theme",
+    "utils"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/tooltip.tsx",
+      "type": "registry:ui",
+      "content": "import * as React from \"react\";\nimport * as TooltipPrimitive from \"@radix-ui/react-tooltip\";\nimport { cn } from \"@/lib/utils\";\n\nexport const TooltipProvider = TooltipPrimitive.Provider;\nexport const Tooltip = TooltipPrimitive.Root;\nexport const TooltipTrigger = TooltipPrimitive.Trigger;\n\nexport const TooltipContent = React.forwardRef<React.ElementRef<typeof TooltipPrimitive.Content>, React.ComponentPropsWithoutRef<typeof TooltipPrimitive.Content>>(\n  ({ className, sideOffset = 6, ...props }, ref) => (\n    <TooltipPrimitive.Content\n      ref={ref}\n      sideOffset={sideOffset}\n      className={cn(\"z-50 border-2 border-border bg-secondary px-3 py-1.5 text-sm font-semibold text-secondary-foreground\", className)}\n      {...props}\n    />\n  ),\n);\nTooltipContent.displayName = \"TooltipContent\";\n"
+    }
+  ]
+}

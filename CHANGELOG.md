@@ -7,3 +7,7 @@
 - Scaffold of the ZEO Brutalist theme with per-product accent overrides, Button, Badge,
   Card and Input primitives, a registry manifest, a lookdev gallery with a product
   accent switcher, and dependency-free token, contrast and class checks.
+- Dialog, Tabs, Accordion, Command, Table, Alert, Progress, Skeleton, Toast, Tooltip,
+  Label, Textarea and Checkbox primitives, a registry build and staleness check, and
+  axe-core and screenshot tools for the gallery.
+- MIT license and agent instructions.
