@@ -11,7 +11,7 @@
     {
       "path": "src/components/ui/skeleton.tsx",
       "type": "registry:ui",
-      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\nexport function Skeleton({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {\n  return <div aria-hidden=\"true\" className={cn(\"border-2 border-border bg-muted\", className)} {...props} />;\n}\n"
+      "content": "import * as React from \"react\";\nimport { cn } from \"@/lib/utils\";\n\nexport function Skeleton({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {\n  return <div aria-hidden=\"true\" className={cn(\"border-2 border-border bg-muted-foreground/30\", className)} {...props} />;\n}\n"
     }
   ]
 }

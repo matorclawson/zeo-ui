@@ -14,3 +14,4 @@
 - Generated package lockfile from the first registry install on the Linux venue.
 - Self-hosted Space Grotesk and Source Serif 4 (OFL, via @fontsource) in the gallery; no
   third-party font requests.
+- Skeleton uses a visible ink-tinted fill, shown in the gallery as stacked bars.

@@ -131,7 +131,12 @@ function Gallery() {
         <Alert variant="accent"><AlertTitle>Update available</AlertTitle><AlertDescription>Same pattern in every product.</AlertDescription></Alert>
         <Alert variant="danger"><AlertTitle>Sign-in failed</AlertTitle><AlertDescription>Check your passphrase and try again.</AlertDescription></Alert>
         <Progress value={60} aria-label="Install progress" />
-        <Skeleton className="h-10 max-w-md" />
+        <div className="max-w-md space-y-2" role="status" aria-label="Loading example">
+          <Skeleton className="h-8 w-2/3" />
+          <Skeleton className="h-4 w-full" />
+          <Skeleton className="h-4 w-5/6" />
+          <Skeleton className="h-4 w-1/2" />
+        </div>
         <div className="flex flex-wrap gap-4">
           <Dialog>
             <DialogTrigger asChild><Button variant="outline">Open dialog</Button></DialogTrigger>
