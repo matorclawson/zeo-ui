@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+/*
+ * ZEO Brutalist theme. Single source of raw values: nothing outside this file may
+ * contain a hex color, a px radius or an arbitrary shadow (tools/check-tokens.mjs).
+ * Apps may override ONLY --zeo-accent, --zeo-accent-fg and --zeo-accent-soft.
+ */
+:root {
+  --zeo-ink: #0a0a0a;
+  --zeo-paper: #ffffff;
+  --zeo-bone: #f2f0eb;
+  --zeo-ink-2: #3a3a3a;
+
+  /* Accent: the only per-app override. Ink-on-accent must reach WCAG AA (4.5:1). */
+  --zeo-accent: #ff4f00;
+  --zeo-accent-fg: #0a0a0a;
+  --zeo-accent-soft: #ffd9c7;
+
+  --zeo-border-w: 2px;
+  --zeo-shadow: 6px 6px 0 0 var(--zeo-ink);
+  --zeo-shadow-sm: 3px 3px 0 0 var(--zeo-ink);
+
+  /* shadcn semantic variables */
+  --background: var(--zeo-bone);
+  --foreground: var(--zeo-ink);
+  --card: var(--zeo-paper);
+  --card-foreground: var(--zeo-ink);
+  --popover: var(--zeo-paper);
+  --popover-foreground: var(--zeo-ink);
+  --primary: var(--zeo-accent);
+  --primary-foreground: var(--zeo-accent-fg);
+  --secondary: var(--zeo-ink);
+  --secondary-foreground: var(--zeo-paper);
+  --muted: var(--zeo-bone);
+  --muted-foreground: var(--zeo-ink-2);
+  --accent: var(--zeo-accent-soft);
+  --accent-foreground: var(--zeo-ink);
+  --destructive: #b00020;
+  --destructive-foreground: var(--zeo-paper);
+  --border: var(--zeo-ink);
+  --input: var(--zeo-ink);
+  --ring: var(--zeo-accent);
+  --radius: 0px;
+}
+
+/* Per-app accents. Selected with <html data-zeo-app="...">. Values only, never layout. */
+[data-zeo-app="zeroemployee"] { --zeo-accent: #ff4f00; --zeo-accent-soft: #ffd9c7; }
+[data-zeo-app="openagentinbox"] { --zeo-accent: #22d3ee; --zeo-accent-soft: #cffafe; }
+[data-zeo-app="openpassword"] { --zeo-accent: #facc15; --zeo-accent-soft: #fef3c7; }
+[data-zeo-app="harnessdoctor"] { --zeo-accent: #4ade80; --zeo-accent-soft: #dcfce7; }
+[data-zeo-app="opendynamics"] { --zeo-accent: #a78bfa; --zeo-accent-soft: #ede9fe; }
+[data-zeo-app="nonlinear"] { --zeo-accent: #f472b6; --zeo-accent-soft: #fce7f3; }
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --shadow-zeo: var(--zeo-shadow);
+  --shadow-zeo-sm: var(--zeo-shadow-sm);
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@layer base {
+  * { border-color: var(--border); }
+  body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
+  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+}

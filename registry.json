@@ -1,0 +1,51 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "zeo-ui",
+  "homepage": "https://github.com/rodriveracom/zeo-ui",
+  "items": [
+    {
+      "name": "zeo-brutalist-theme",
+      "type": "registry:style",
+      "title": "ZEO Brutalist theme",
+      "description": "Tokens and shadcn semantic variable mapping. Apps may override only --zeo-accent, --zeo-accent-fg and --zeo-accent-soft.",
+      "files": [{ "path": "src/styles/zeo-brutalist.css", "type": "registry:style", "target": "src/styles/zeo-brutalist.css" }]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "dependencies": ["@radix-ui/react-slot", "class-variance-authority"],
+      "registryDependencies": ["zeo-brutalist-theme", "utils"],
+      "files": [{ "path": "src/components/ui/button.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "dependencies": ["class-variance-authority"],
+      "registryDependencies": ["zeo-brutalist-theme", "utils"],
+      "files": [{ "path": "src/components/ui/badge.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "registryDependencies": ["zeo-brutalist-theme", "utils"],
+      "files": [{ "path": "src/components/ui/card.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "registryDependencies": ["zeo-brutalist-theme", "utils"],
+      "files": [{ "path": "src/components/ui/input.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "cn helper",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [{ "path": "src/lib/utils.ts", "type": "registry:lib" }]
+    }
+  ]
+}
