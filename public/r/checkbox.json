@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "checkbox",
+  "type": "registry:ui",
+  "title": "Checkbox",
+  "dependencies": [
+    "@radix-ui/react-checkbox",
+    "lucide-react"
+  ],
+  "registryDependencies": [
+    "https://raw.githubusercontent.com/rodriveracom/zeo-ui/main/public/r/zeo-brutalist-theme.json",
+    "https://raw.githubusercontent.com/rodriveracom/zeo-ui/main/public/r/utils.json"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/checkbox.tsx",
+      "type": "registry:ui",
+      "content": "import * as React from \"react\";\nimport * as CheckboxPrimitive from \"@radix-ui/react-checkbox\";\nimport { Check } from \"lucide-react\";\nimport { cn } from \"@/lib/utils\";\n\nexport const Checkbox = React.forwardRef<React.ElementRef<typeof CheckboxPrimitive.Root>, React.ComponentPropsWithoutRef<typeof CheckboxPrimitive.Root>>(\n  ({ className, ...props }, ref) => (\n    <CheckboxPrimitive.Root\n      ref={ref}\n      className={cn(\"flex size-6 shrink-0 items-center justify-center border-2 border-input bg-card data-[state=checked]:bg-primary data-[state=checked]:text-primary-foreground\", className)}\n      {...props}\n    >\n      <CheckboxPrimitive.Indicator>\n        <Check className=\"size-4\" strokeWidth={4} aria-hidden=\"true\" />\n      </CheckboxPrimitive.Indicator>\n    </CheckboxPrimitive.Root>\n  ),\n);\nCheckbox.displayName = \"Checkbox\";\n"
+    }
+  ]
+}
