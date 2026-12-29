@@ -39,7 +39,7 @@
   --destructive-foreground: var(--zeo-paper);
   --border: var(--zeo-ink);
   --input: var(--zeo-ink);
-  --ring: var(--zeo-accent);
+  --ring: var(--zeo-ink); /* shared focus colour: 3:1+ on bone and paper, independent of accent */
   --radius: 0px;
 }
 

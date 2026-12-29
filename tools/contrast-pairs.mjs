@@ -23,6 +23,8 @@ const pairs = [
   ['ink-2 on bone', ink2, bone, 4.5],
   ['ink-2 on paper', ink2, paper, 4.5],
   ['paper on ink', paper, ink, 4.5],
+  ['focus ring (ink) on bone', ink, bone, 3],
+  ['focus ring (ink) on paper', ink, paper, 3],
 ]
 for (const m of css.matchAll(/\[data-zeo-app="([a-z]+)"\]\s*{\s*--zeo-accent:\s*(#[0-9a-fA-F]{6});\s*--zeo-accent-soft:\s*(#[0-9a-fA-F]{6});/g)) {
   pairs.push([`${m[1]} accent-fg on accent`, fg, m[2], 4.5])

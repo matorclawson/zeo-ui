@@ -4,27 +4,27 @@
     {
       "name": "zeo-brutalist-theme",
       "type": "registry:style",
-      "sha256": "f29aee6b8f356fdd016d892ab5bb0c1c2cb89e9a0dc67942713b018fc488e6c3"
+      "sha256": "d14c53bd8b6aceb246ab48cefd0f9296995a4727fde11d09b09b131b34ef3d60"
     },
     {
       "name": "button",
       "type": "registry:ui",
-      "sha256": "e71aa6dac88073738b9011b39f4054aae8ed69f03a2f3bb4c9f550460efca738"
+      "sha256": "ce59a055871e9625ef896799f8f2b9b7b968d4e72aebdfe5e760a9c53d5625de"
     },
     {
       "name": "badge",
       "type": "registry:ui",
-      "sha256": "612c2f72d9a144164f836ef134bef9d1505c2f9f550e17d00a71d8ba0fbf5b6c"
+      "sha256": "7ecc8e75fac00d4c5beac8c24b9d6fb00e3295bc842a4c6627bcde759b308936"
     },
     {
       "name": "card",
       "type": "registry:ui",
-      "sha256": "d51a31a9c241a26e5a58c18b6a4a517a898404ed1fb2f5736225f84dcc43d2fe"
+      "sha256": "0fc58aa588b9643b9e75da73c1d8f866122d5f3c916041a5fd3f110202693d71"
     },
     {
       "name": "input",
       "type": "registry:ui",
-      "sha256": "866b5a7cfdd4f097561c50d722d7d96ba24e04a8d90a9d106429108d0ff2b7a1"
+      "sha256": "5446bf94c880da3dc75bf7166725922309bd2400fcf6230c256ef23e7b196011"
     },
     {
       "name": "utils",
@@ -34,67 +34,67 @@
     {
       "name": "label",
       "type": "registry:ui",
-      "sha256": "82f3a94defe80c1fdb07bac8fe9d9350e46b66e8c0fcd0a52b2723b54fb7f39c"
+      "sha256": "cead71610008b2d62640f0678200010d4b48023c6b5fb65af2c3dee7f6c6a0eb"
     },
     {
       "name": "textarea",
       "type": "registry:ui",
-      "sha256": "d0c22b1a5dec65f06a77a7e95aca69d20b2a4ff77dc9d512054ef70d206c4c3d"
+      "sha256": "89453dd812e6d8d9526e5d92c7ff65c9d31e91446cd18e70d4ee75bf4109cfc1"
     },
     {
       "name": "checkbox",
       "type": "registry:ui",
-      "sha256": "ddf3cb5f93f6838463347ec0b5ce983902b2783ec6b47eb421f1cc63c4a005e9"
+      "sha256": "8dda362c28f74217d244dd51ecee4041ab5140dd839dbf59b42e30a3dd1a9589"
     },
     {
       "name": "tabs",
       "type": "registry:ui",
-      "sha256": "03d246564b2391eac2db43fcbe3db687d5c05f6a891bc176fc1ed07cc543ac52"
+      "sha256": "10f593c491f5a515ea460bde54cae8b3cece607b20f3af8ef6c072a54c01a3a2"
     },
     {
       "name": "accordion",
       "type": "registry:ui",
-      "sha256": "5d09c19a6cf3b5abf047245c3fd3a6e9c6db374856a418d3c3d344b6e2f2c557"
+      "sha256": "81180ef83c8fd2737f208f0ba86e0bd9cecace4ee730df35785e485292139436"
     },
     {
       "name": "dialog",
       "type": "registry:ui",
-      "sha256": "cc30bbcb9ce6385cd2cf45642195f70b0e8946b7dc28a5fd46147bd0cb41f215"
+      "sha256": "df3dddaa9aba21d90a043eec12aabfd1c1816d78a12eef71ddc44fa95bd13ea2"
     },
     {
       "name": "tooltip",
       "type": "registry:ui",
-      "sha256": "9236a3a7bb40f3546f3a7521382434af5f396d13381ecd0357a78b944aa6acb6"
+      "sha256": "5eb2fdcb2a7a39774b1f777896e5faaf7dd29c110d7685e9b2c8664db4c14a03"
     },
     {
       "name": "table",
       "type": "registry:ui",
-      "sha256": "ce8af0cedb7749cf72776353c2e6632322304330adbd507dbccf3959194ab7ba"
+      "sha256": "ef193807133124613da237ea8a17685772b5537484fa217d69334acc423832a0"
     },
     {
       "name": "alert",
       "type": "registry:ui",
-      "sha256": "dde54151d318e85795ed37c16b6515377aeb96362759738b56394e07e52fcc98"
+      "sha256": "635d636c94a3861f3490b6d5ab5da4e259c6c62f5b6fbd4672a850fc13bbb3cb"
     },
     {
       "name": "progress",
       "type": "registry:ui",
-      "sha256": "3afd3556c90a2a557446891ac14a9b58d4a3a991fad3531e1469eefa0c4338d8"
+      "sha256": "08cc3b9aad77de4c5dee7e5b3da1dd727d347f0a9cd4c495a81ae60fa66df81c"
     },
     {
       "name": "skeleton",
       "type": "registry:ui",
-      "sha256": "6a4b6f5b7f7711ae9f99a67314df16941f8d2383685d6a8340278d3070ba7fd5"
+      "sha256": "5c786937a6b60b6f132a8114d74e494098d56e3eed717f254a872233a4c5ebc1"
     },
     {
       "name": "sonner",
       "type": "registry:ui",
-      "sha256": "181e3dffc9aa4fd47dd783bc1143a7fee072506c1e0343e4241b5cacea8efd7f"
+      "sha256": "a8c96d01255297ec0730033b4f190b2a15faa68ea073899744ec5a4bbd99f3c6"
     },
     {
       "name": "command",
       "type": "registry:ui",
-      "sha256": "1e18059fcbdafe45ac2c4d16a602512567df7e94a745386194c3dda8063f34de"
+      "sha256": "9ebab0274107aee553da7023ced61aef7e52635ca1146c584927ba518fd72bad"
     }
   ]
 }

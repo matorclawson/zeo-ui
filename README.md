@@ -10,14 +10,16 @@ radius, typography, focus rings, dialogs, tables and security/updates/login patt
 identical.
 
 Status: Gate 3 scaffold, not released. Proposal documents: zeo-site `docs/design/GATE-1-*`
-and `GATE-2-*`. License: undecided (pending the Architect/Operator ruling); no license
+and `GATE-2-*`. License: MIT (see `LICENSE`).
 
 ## Checks
 
-`npm run qa` runs three dependency-free checks: `check:tokens` (raw hex, radius, arbitrary
+`npm run qa` runs four dependency-free checks: `check:tokens` (raw hex, radius, arbitrary
 shadows and gradients only in the theme file), `check:contrast` (WCAG pairs from the real
-theme values, including each app accent) and `check:classes` (forbidden house classes).
-axe-core over the gallery and the registry build are the next items. Builds and installs
+theme values, including each app accent and the shared ink focus ring), `check:classes`
+(forbidden house classes) and `registry:check` (`public/r` is current and every registry
+dependency is a full URL that resolves to a generated item). `axe-core` over the gallery
+(`npm run check:axe`) and `npm run registry:build` are separate commands. Builds and installs
 run on the admitted Linux venue only, not on the Mac mini.
 
 ## Gallery
